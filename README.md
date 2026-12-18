@@ -51,7 +51,7 @@ If you already have a Neovim configuration, back it up before proceeding.
 Clone this repository:
 
 ```bash
-git clone https://github.com/justX01/nvim.git ~/.config/nvim
+git clone https://github.com/justX01/nvim.git](https://github.com/justX01/nvim_simple_config.git ~/.config/nvim
 ```
 
 Start Neovim:
