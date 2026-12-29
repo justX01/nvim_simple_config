@@ -55,7 +55,6 @@ git clone https://github.com/justX01/nvim_simple_config.git ~/.config/nvim```
 
 Start Neovim:
 
-```bash
 nvim
 ```
 
